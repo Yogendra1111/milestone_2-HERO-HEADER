@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ELSEWHERE — Explore the World</title>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400,20,1;0,9..144,600,20,1;1,9..144,400,20,1&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body class="bg-[#F5F3EB] text-[#203D32]">
+    
+<header id="header" class="px-6 md:px-12 py-6 border-b border-[#203D32]/15">
+
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+
+        <a href="#" class="flex items-center gap-3">
+
+            <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+                <circle cx="21" cy="21" r="19" stroke="#203D32" stroke-width="1.5"/>
+                <path d="M27 14L23 24L15 28L19 18L27 14Z"
+                      fill="#D66B43"/>
+                <circle cx="21" cy="21" r="2" fill="#203D32"/>
+            </svg>
+
+            <div>
+                <h1 class="text-xl font-bold tracking-tight">
+                    <span class="text-[#D66B43]">/</span>   ELSEWHERE
+                </h1>
+
+                <p class="text-[9px] tracking-[3px] uppercase text-[#203D32]/60">
+                    World Explorer
+                </p>
+            </div>
+
+        </a>
+
+
+        <nav class="hidden md:flex items-center gap-9 text-sm font-medium">
+
+            <a href="#explorer" class="hover:text-[#D66B43] transition">
+                Explore
+            </a>
+
+            <a href="#favorites" class="hover:text-[#D66B43] transition">
+                Saved Places
+            </a>
+
+            <a href="#compare" class="hover:text-[#D66B43] transition">
+                Compare
+            </a>
+
+        </nav>
+
+
+        <div class="hidden sm:flex items-center gap-2">
+
+            <span class="w-2 h-2 rounded-full bg-[#D66B43]"></span>
+
+            <span class="text-xs tracking-widest uppercase">
+                Global Edition
+            </span>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+    <main>
+<section id="hero" class="px-6 md:px-12 py-16 md:py-24">
+
+    <div class="max-w-7xl mx-auto">
+
+        <div class="flex items-center gap-3 mb-10">
+
+            <span class="text-xs font-medium tracking-[3px] uppercase">
+                The World, Documented
+            </span>
+
+            <span class="w-12 h-px bg-[#D66B43]"></span>
+
+            <span class="text-xs text-[#203D32]/50"
+                  style="font-family: 'IBM Plex Mono', monospace;">
+                EDITION 001
+            </span>
+
+        </div>
+
+
+        <div class="grid md:grid-cols-12 gap-12 items-center">
+
+            <div class="md:col-span-7">
+
+                <p class="text-[#D66B43] uppercase tracking-[4px] text-xs mb-6">
+                    A digital geography journal
+                </p>
+
+                <h2 class="text-6xl md:text-8xl leading-[0.95] tracking-tight font-normal"
+                    style="font-family: 'Fraunces', serif;">
+
+                    Beyond
+
+                    <span class="block italic text-[#D66B43]">
+                        borders.
+                    </span>
+
+                    Into the
+
+                    <span class="block">
+                        world.
+                    </span>
+
+                </h2>
+
+
+                <p class="mt-8 text-base md:text-lg text-[#203D32]/65 max-w-md leading-relaxed">
+
+                    Every country has a story. Explore the places,
+                    people, languages and details that make our
+                    world extraordinary.
+
+                </p>
+
+
+                <div class="flex flex-wrap items-center gap-5 mt-10">
+
+                    <a href="#explorer"
+                       class="bg-[#203D32] text-[#F5F3EB] px-7 py-4 text-sm font-medium hover:bg-[#D66B43] transition duration-300">
+
+                        Explore Countries →
+
+                    </a>
+
+                    <span class="text-xs uppercase tracking-widest text-[#203D32]/55">
+                        Discover. Learn. Compare.
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="md:col-span-5">
+
+                <div class="relative bg-[#E8E5D9] min-h-[350px] md:min-h-[430px] overflow-hidden flex items-center justify-center">
+
+                    <div class="absolute inset-0 opacity-30"
+                         style="background-image: radial-gradient(#203D32 1px, transparent 1px); background-size: 18px 18px;">
+                    </div>
+
+
+                    <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full border border-[#203D32]/30 flex items-center justify-center">
+
+                        <div class="absolute w-[85%] h-[85%] rounded-full border border-[#203D32]/30"></div>
+
+                        <div class="absolute w-[65%] h-[65%] rounded-full border border-[#203D32]/30"></div>
+
+
+                        <svg viewBox="0 0 200 200"
+                             class="w-48 h-48 md:w-60 md:h-60 relative">
+
+                            <circle cx="100" cy="100" r="70"
+                                    stroke="#203D32"
+                                    stroke-width="1"
+                                    fill="none"/>
+
+                            <path d="M100 30 L108 92 L100 100 L92 108 Z"
+                                  fill="#D66B43"/>
+
+                            <path d="M100 170 L92 108 L100 100 L108 92 Z"
+                                  fill="#203D32"/>
+
+                            <circle cx="100" cy="100" r="5"
+                                    fill="#F5F3EB"
+                                    stroke="#203D32"
+                                    stroke-width="2"/>
+
+                            <path d="M100 15 V25 M100 175 V185
+                                     M15 100 H25 M175 100 H185"
+                                  stroke="#203D32"
+                                  stroke-width="1.5"/>
+
+                        </svg>
+
+
+                        <span class="absolute top-5 text-[10px] tracking-[3px] uppercase"
+                              style="font-family: 'IBM Plex Mono', monospace;">
+                            N / 90°
+                        </span>
+
+                    </div>
+
+
+                    <div class="absolute bottom-5 left-5 right-5 flex justify-between items-end">
+
+                        <div>
+                            <p class="text-[10px] tracking-widest uppercase text-[#203D32]/60">
+                                Navigation
+                            </p>
+
+                            <p class="text-sm font-semibold">
+                                Your world begins here.
+                            </p>
+                        </div>
+
+                        <span class="text-xs"
+                              style="font-family: 'IBM Plex Mono', monospace;">
+                            01 — 25
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="mt-16 pt-5 border-t border-[#203D32]/20 flex justify-between items-center">
+
+            <span class="text-xs uppercase tracking-widest text-[#203D32]/50">
+                An atlas for the curious
+            </span>
+
+            <span class="text-xs"
+                  style="font-family: 'IBM Plex Mono', monospace;">
+                EXPLORE / 2026
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="explorer" class="px-6 md:px-12 py-20">
+
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
+
+        <div>
+            <p class="text-sm uppercase tracking-[0.25em] text-[#D66B43] mb-3">
+                The world, at your fingertips
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-['Fraunces'] font-semibold">
+                Explore countries<span class="text-[#D66B43]">.</span>
+            </h2>
+
+            <p class="text-[#203D32]/70 mt-3 max-w-xl">
+                Discover places, people and cultures from every corner of the world.
+            </p>
+        </div>
+
+        <p class="text-sm text-[#203D32]/60">
+            YOUR NEXT DISCOVERY STARTS HERE
+        </p>
+
+    </div>
+
+<button
+    id="refresh-button"
+    class="mt-4 px-5 py-3 bg-[#203D32] text-white rounded-lg hover:bg-[#D66B43] transition"
+>
+    Refresh Countries ↻
+</button>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+
+        <div class="md:col-span-1">
+            <label for="search-input" class="block text-sm mb-2">
+                Search country
+            </label>
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="e.g. India, Japan, Brazil..."
+                class="w-full px-5 py-4 bg-white border border-[#203D32]/15 rounded-xl outline-none focus:border-[#D66B43]"
+            >
+        </div>
+
+        <div>
+            <label for="region-filter" class="block text-sm mb-2">
+                Select region
+            </label>
+
+            <select
+                id="region-filter"
+                class="w-full px-5 py-4 bg-white border border-[#203D32]/15 rounded-xl outline-none focus:border-[#D66B43]"
+            >
+                <option value="all">All regions</option>
+                <option value="Africa">Africa</option>
+                <option value="Americas">Americas</option>
+                <option value="Asia">Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="Oceania">Oceania</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="sort-filter" class="block text-sm mb-2">
+                Sort countries
+            </label>
+
+            <select
+                id="sort-filter"
+                class="w-full px-5 py-4 bg-white border border-[#203D32]/15 rounded-xl outline-none focus:border-[#D66B43]"
+            >
+                <option value="default">Default order</option>
+                <option value="population-high">Population: High to Low</option>
+                <option value="population-low">Population: Low to High</option>
+                <option value="area-high">Area: Large to Small</option>
+                <option value="area-low">Area: Small to Large</option>
+            </select>
+        </div>
+
+    </div>
+
+    <div
+        id="countries-container"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+    >
+    </div>
+
+    <p id="loading-message" class="text-center py-10">
+        Discovering the world...
+    </p>
+
+    <p id="error-message" class="hidden text-center py-10 text-red-700">
+        Something went wrong. Please try again.
+    </p>
+
+    <p id="empty-message" class="hidden text-center py-10">
+        No countries found. Try another search.
+    </p>
+
+</section>
+
+<section id="favorites" class="px-6 md:px-12 py-20 bg-[#EAE8DE]">
+
+    <p class="text-sm uppercase tracking-[0.25em] text-[#D66B43] mb-3">
+        Your personal collection
+    </p>
+
+    <h2 class="text-4xl font-['Fraunces'] font-semibold mb-3">
+        Saved places.
+    </h2>
+
+    <p class="text-[#203D32]/70 mb-10">
+        Keep your favourite countries close.
+    </p>
+
+    <div id="favorites-container"
+         class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+    </div>
+
+    <p id="favorites-empty" class="text-[#203D32]/60 py-8">
+        Your collection is empty. Save a country to see it here.
+    </p>
+
+</section>
+
+<section id="country-details" class="px-6 md:px-12 py-20 hidden">
+
+    <div class="mb-8">
+        <p class="text-sm uppercase tracking-[0.25em] text-[#D66B43] mb-3">
+            Country profile
+        </p>
+
+        <h2 id="detail-country-name"
+            class="text-4xl font-['Fraunces'] font-semibold">
+            Country details
+        </h2>
+    </div>
+
+    <div id="country-detail-content">
+
+    </div>
+
+    <div id="border-countries" class="mt-8">
+
+    </div>
+
+</section>
+
+
+<section id="compare" class="px-6 md:px-12 py-20 bg-[#EAE8DE]">
+
+    <p class="text-sm uppercase tracking-[0.25em] text-[#D66B43] mb-3">
+        Side by side
+    </p>
+
+    <h2 class="text-4xl font-['Fraunces'] font-semibold mb-3">
+        Compare countries.
+    </h2>
+
+    <p class="text-[#203D32]/70 mb-10">
+        Compare two countries from your saved collection.
+    </p>
+
+    <div id="comparison-container"
+         class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <div id="compare-country-one"
+             class="bg-white rounded-2xl p-8 min-h-48">
+            <p class="text-[#203D32]/50">First country</p>
+        </div>
+
+        <div id="compare-country-two"
+             class="bg-white rounded-2xl p-8 min-h-48">
+            <p class="text-[#203D32]/50">Second country</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer id="footer"
+        class="bg-[#203D32] text-[#F5F3EB] px-6 md:px-12 py-10">
+
+    <div class="flex flex-col md:flex-row justify-between gap-6">
+
+        <div>
+            <h2 class="text-2xl font-['Fraunces'] font-semibold">
+                ELSEWHERE.
+            </h2>
+
+            <p class="text-sm text-white/60 mt-2">
+                A digital journal of the world.
+            </p>
+        </div>
+
+        <p class="text-sm text-white/60">
+            Explore. Discover. Understand.
+        </p>
+
+    </div>
+
+    <div class="border-t border-white/20 mt-8 pt-6">
+        <p class="text-xs text-white/50">
+            © 2026 ELSEWHERE. Built with JavaScript.
+        </p>
+    </div>
+
+</footer>
+
+
+    <script src="./js/app.js"></script>
+
+</body>
+
+</html>
